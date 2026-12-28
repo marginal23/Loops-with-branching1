@@ -33,7 +33,7 @@ int main() {
   cout << "Enter the dynamic viscosity of the gas (Pa*s): ";
   cin >> dynamicViscosity;
 
-  for (int velocityIndex = 0; velocityIndex < velocityCount; velocityIndex++) {
+  for (int velocityIndex = 0; velocityIndex < velocityCount; ++velocityIndex) {
     cout << "Enter the gas velocity (m/s): ";
     cin >> gasVelocity;
 
