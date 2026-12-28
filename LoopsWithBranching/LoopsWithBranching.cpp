@@ -37,14 +37,12 @@ int main() {
     cout << "Enter the gas velocity (m/s): ";
     cin >> gasVelocity;
 
-    reynoldsNumber =
-      gasVelocity * channelWidth * gasDensity / dynamicViscosity;
+    reynoldsNumber = gasVelocity * channelWidth * gasDensity / dynamicViscosity;
 
     if (reynoldsNumber < criticalReynolds) {
       resistanceCoefficient =
         lowReynoldsFactor / pow(reynoldsNumber, lowReynoldsExponent);
-    }
-    else {
+    } else {
       resistanceCoefficient =
         highReynoldsFactor / pow(reynoldsNumber, highReynoldsExponent);
     }
